@@ -3,7 +3,7 @@
 An ETL (Extract, Transform, Load) pipeline built with **Python (Pandas)** and **SQLite** to clean raw server logs, normalize the data into a relational database, and prepare it for error monitoring and analysis.
 
 ## Project Structure
-
+```text
 project6-server-log-error-monitor/
 ├── data/
 │   ├── logdata.csv       # Raw server log dataset (ignored in Git)
@@ -12,6 +12,7 @@ project6-server-log-error-monitor/
 │   └── clean_and_load.py # ETL script for cleaning and loading logs
 ├── .gitignore
 └── README.md
+```
 
 ## ETL Pipeline (`src/clean_and_load.py`)
 
