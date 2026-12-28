@@ -31,3 +31,15 @@ project6-server-log-error-monitor/
 - **`services`**: `service_id` (PK), `service_name` (UNIQUE)
 - **`logs`**: `log_id` (PK, AUTOINCREMENT), `timestamp`, `hour`, `log_level`, `service_id` (FK), `message`, `request_id`, `user_name`, `client_ip`, `time_taken_ms`, `is_error`
 
+## Visualizations
+
+### Error Rate by Service
+![Error Rate by Service](images/error_rate_by_service.png)
+
+### Error Rate by Hour
+![Error Rate by Hour](images/error_rate_by_hour.png)
+
+## Key Findings
+- **Service Performance:** `ServiceB` and `ServiceA` show very close error rates (~27.6%).
+- **Peak Activity & Errors:** Most log volume occurred at hour `08` (81,094 logs, 27.85% error rate), followed by hour `09` (18,906 logs, 27.47% error rate).
+
